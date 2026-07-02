@@ -1,0 +1,5 @@
+streamlit>=1.36
+google-genai>=1.0
+python-dotenv>=1.0
+requests>=2.27
+ddgs>=6.0
